@@ -1,0 +1,6 @@
+{
+  "name": "WayPoint",
+  "description": "An interactive high-fidelity showcase of the WayPoint intent-routing engine with customized brain dumps, active commute simulations, live proximity alerts, and real-time commerce bidding.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
